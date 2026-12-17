@@ -1,7 +1,7 @@
 ---
 title: "New job"
 description: "Huge congrats!"
-publishDate: 2026-11-14
+publishDate: 2026-12-17
 tags: ["software-engineering", "ai"]
 ---
 
